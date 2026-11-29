@@ -25,19 +25,21 @@
 ---
 """
 ### 🚀 대표 프로젝트 & 포트폴리오
-- 🌐 **[공공기관/소상공인 AI 교육 랜딩페이지](https://[본인아이디].github.io/public-ai-landing)**: Gemini 기반 실시간 챗봇 및 제안서 접수 자동화 시스템
+- 🌐 **[공공기관/소상공인 AI 교육 랜딩페이지](https://galaxyhaileyxzy.github.io/public-ai-landing)**: Gemini 기반 실시간 챗봇 및 제안서 접수 자동화 시스템
 - 📑 **AI 바이브 코딩 6시간 원데이 커리큘럼**: 비전공자를 위한 실무 중심 강의 패키지
 """
 ---
 
 ### 📊 GitHub Activity
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=[본인아이디]&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=[본인아이디]&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
+  <img src="https://github-readme-stats.vercel.app/api?username=galaxyhaileyxzy&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=galaxyhaileyxzy&layout=compact&theme=tokyonight&hide_border=true" alt="Top Langs" />
 </p>
 
 ---
+<!-- 
 
 ### 📫 Contact & Channels
 - **Email**: `your-email@example.com`
 - **Blog / Website**: [https://your-blog-or-site.com](https://your-blog-or-site.com)
+-->
